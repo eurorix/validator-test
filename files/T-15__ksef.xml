@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Faktura xmlns="http://crd.gov.pl/wzor/2025/06/25/13775/">
+  <Naglowek>
+    <KodFormularza kodSystemowy="FA (3)" wersjaSchemy="1-0E">FA</KodFormularza>
+    <WariantFormularza>3</WariantFormularza>
+    <DataWytworzeniaFa>2026-12-24T12:00:00Z</DataWytworzeniaFa>
+    <SystemInfo>Eurorix</SystemInfo>
+  </Naglowek>
+  <Podmiot1>
+    <DaneIdentyfikacyjne>
+      <NIP>9999999918</NIP>
+      <Nazwa>Przykład Usługi Sp. z o.o.</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres>
+      <KodKraju>PL</KodKraju>
+      <AdresL1>ul. Świętokrzyska 14</AdresL1>
+      <AdresL2>00-050 Warszawa</AdresL2>
+    </Adres>
+    <DaneKontaktowe>
+      <Email>billing@pl.example.com</Email>
+      <Telefon>+49301234567</Telefon>
+    </DaneKontaktowe>
+  </Podmiot1>
+  <Podmiot2>
+    <DaneIdentyfikacyjne>
+      <NIP>9999999829</NIP>
+      <Nazwa>Łódź Żółw S.A.</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres>
+      <KodKraju>PL</KodKraju>
+      <AdresL1>ul. Piotrkowska 1</AdresL1>
+      <AdresL2>90-001 Łódź</AdresL2>
+    </Adres>
+    <DaneKontaktowe>
+      <Email>billing@pl.example.com</Email>
+      <Telefon>+49301234567</Telefon>
+    </DaneKontaktowe>
+    <JST>2</JST>
+    <GV>2</GV>
+  </Podmiot2>
+  <Fa>
+    <KodWaluty>EUR</KodWaluty>
+    <P_1>2026-12-01</P_1>
+    <P_2>T-15</P_2>
+    <P_6>2026-11-28</P_6>
+    <P_13_1>999.99</P_13_1>
+    <P_14_1>230.00</P_14_1>
+    <P_14_1W>977.89</P_14_1W>
+    <P_15>1229.99</P_15>
+    <Adnotacje>
+      <P_16>2</P_16>
+      <P_17>2</P_17>
+      <P_18>2</P_18>
+      <P_18A>2</P_18A>
+      <Zwolnienie>
+        <P_19N>1</P_19N>
+      </Zwolnienie>
+      <NoweSrodkiTransportu>
+        <P_22N>1</P_22N>
+      </NoweSrodkiTransportu>
+      <P_23>2</P_23>
+      <PMarzy>
+        <P_PMarzyN>1</P_PMarzyN>
+      </PMarzy>
+    </Adnotacje>
+    <RodzajFaktury>VAT</RodzajFaktury>
+    <DodatkowyOpis>
+      <Klucz>Referencja nabywcy</Klucz>
+      <Wartosc>04011000-12345-34</Wartosc>
+    </DodatkowyOpis>
+    <FaWiersz>
+      <NrWierszaFa>1</NrWierszaFa>
+      <P_7>Oprogramowanie</P_7>
+      <P_8A>szt.</P_8A>
+      <P_8B>1</P_8B>
+      <P_9A>999.99</P_9A>
+      <P_11>999.99</P_11>
+      <P_12>23</P_12>
+      <KursWaluty>4.2517</KursWaluty>
+    </FaWiersz>
+    <Platnosc>
+      <TerminPlatnosci>
+        <Termin>2026-12-31</Termin>
+      </TerminPlatnosci>
+      <FormaPlatnosci>6</FormaPlatnosci>
+      <RachunekBankowy>
+        <NrRB>DE89370400440532013000</NrRB>
+      </RachunekBankowy>
+    </Platnosc>
+  </Fa>
+</Faktura>

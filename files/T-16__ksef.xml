@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Faktura xmlns="http://crd.gov.pl/wzor/2025/06/25/13775/">
+  <Naglowek>
+    <KodFormularza kodSystemowy="FA (3)" wersjaSchemy="1-0E">FA</KodFormularza>
+    <WariantFormularza>3</WariantFormularza>
+    <DataWytworzeniaFa>2026-12-24T12:00:00Z</DataWytworzeniaFa>
+    <SystemInfo>Eurorix</SystemInfo>
+  </Naglowek>
+  <Podmiot1>
+    <PrefiksPodatnika>PL</PrefiksPodatnika>
+    <DaneIdentyfikacyjne>
+      <NIP>9999999918</NIP>
+      <Nazwa>Przykład Usługi Sp. z o.o.</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres>
+      <KodKraju>PL</KodKraju>
+      <AdresL1>ul. Świętokrzyska 14</AdresL1>
+      <AdresL2>00-050 Warszawa</AdresL2>
+    </Adres>
+    <DaneKontaktowe>
+      <Email>billing@pl.example.com</Email>
+      <Telefon>+49301234567</Telefon>
+    </DaneKontaktowe>
+  </Podmiot1>
+  <Podmiot2>
+    <DaneIdentyfikacyjne>
+      <KodUE>DE</KodUE>
+      <NrVatUE>136695976</NrVatUE>
+      <Nazwa>Müller &amp; Söhne GmbH</Nazwa>
+    </DaneIdentyfikacyjne>
+    <Adres>
+      <KodKraju>DE</KodKraju>
+      <AdresL1>Straße des 17. Juni 1</AdresL1>
+      <AdresL2>10115 Berlin</AdresL2>
+    </Adres>
+    <DaneKontaktowe>
+      <Email>billing@de.example.com</Email>
+      <Telefon>+49301234567</Telefon>
+    </DaneKontaktowe>
+    <JST>2</JST>
+    <GV>2</GV>
+  </Podmiot2>
+  <Fa>
+    <KodWaluty>EUR</KodWaluty>
+    <P_1>2026-12-01</P_1>
+    <P_2>T-16</P_2>
+    <P_6>2026-11-28</P_6>
+    <P_13_9>7200.00</P_13_9>
+    <P_15>7200.00</P_15>
+    <Adnotacje>
+      <P_16>2</P_16>
+      <P_17>2</P_17>
+      <P_18>1</P_18>
+      <P_18A>2</P_18A>
+      <Zwolnienie>
+        <P_19N>1</P_19N>
+      </Zwolnienie>
+      <NoweSrodkiTransportu>
+        <P_22N>1</P_22N>
+      </NoweSrodkiTransportu>
+      <P_23>2</P_23>
+      <PMarzy>
+        <P_PMarzyN>1</P_PMarzyN>
+      </PMarzy>
+    </Adnotacje>
+    <RodzajFaktury>VAT</RodzajFaktury>
+    <DodatkowyOpis>
+      <Klucz>Referencja nabywcy</Klucz>
+      <Wartosc>04011000-12345-34</Wartosc>
+    </DodatkowyOpis>
+    <FaWiersz>
+      <NrWierszaFa>1</NrWierszaFa>
+      <P_7>Programowanie</P_7>
+      <P_8A>godz.</P_8A>
+      <P_8B>160</P_8B>
+      <P_9A>45</P_9A>
+      <P_11>7200.00</P_11>
+      <P_12>np II</P_12>
+    </FaWiersz>
+    <Platnosc>
+      <TerminPlatnosci>
+        <Termin>2026-12-31</Termin>
+      </TerminPlatnosci>
+      <FormaPlatnosci>6</FormaPlatnosci>
+      <RachunekBankowy>
+        <NrRB>DE89370400440532013000</NrRB>
+      </RachunekBankowy>
+    </Platnosc>
+  </Fa>
+</Faktura>
