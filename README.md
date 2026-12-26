@@ -1,6 +1,6 @@
 # Eurorix validator test
 
-[Eurorix](https://eurorix.com) is a free e-invoice generator and converter for France, Germany, Belgium, Poland and Italy. It has no account and no paid plan.
+[Eurorix](https://eurorix.com) is a free e-invoice generator and converter for France, Germany, Belgium, Poland and Italy. One file at a time is free, with no account. Many files at once cost €9 a month, tax included. Payments are not open yet.
 
 This repository holds the files from our own test of 24 December 2026, so that you can repeat it:
 
